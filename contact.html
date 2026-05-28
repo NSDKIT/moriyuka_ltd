@@ -4,230 +4,231 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact — もりゆか</title>
-  <meta name="description" content="もりゆかへのお問い合わせ。出演依頼・MC依頼・取材・OYKOT事業相談など、お気軽にご連絡ください。">
+  <meta name="description" content="もりゆかへのお問い合わせ・SNSリンク。出演依頼・MC依頼・取材・OYKOT相談など。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400&family=Noto+Sans+JP:wght@300;400&family=Work+Sans:wght@100;200;300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .link-icon-ig   { background: linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); }
+    .link-icon-x    { background: #000; }
+    .link-icon-yt   { background: #ff0000; }
+    .link-icon-note { background: #41c9b4; }
+    .link-icon-milc { background: linear-gradient(135deg,#0d1b2a,#1c3a5e); }
+    .link-icon-amity{ background: linear-gradient(135deg,#1a2a3a,#2d4a66); }
+    .link-icon-cf   { background: linear-gradient(135deg,#e75480,#c0392b); }
+    .link-icon-web  { background: linear-gradient(135deg,#4caf50,#2e7d32); }
+  </style>
 </head>
-<body>
+<body data-page="dark">
 
-  <!-- HEADER -->
-  <header class="header" role="banner">
+  <header class="header is-top">
     <div class="header__inner">
       <a href="index.html" class="header__logo">もりゆか</a>
-      <nav class="nav" role="navigation" aria-label="メインナビゲーション">
-        <a href="index.html" class="nav__link">Home</a>
-        <a href="about.html" class="nav__link">About</a>
-        <a href="career.html" class="nav__link">Career</a>
-        <a href="message.html" class="nav__link">Message</a>
-        <a href="oykot.html" class="nav__link">OYKOT</a>
-        <a href="media.html" class="nav__link">Media</a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a href="index.html"   class="nav__link">Home</a>
+        <a href="story.html"   class="nav__link">Story</a>
+        <a href="works.html"   class="nav__link">Works</a>
+        <a href="oykot.html"   class="nav__link">OYKOT</a>
         <a href="contact.html" class="nav__link">Contact</a>
-        <a href="links.html" class="nav__link">Links</a>
       </nav>
-      <button class="hamburger" aria-label="メニューを開く" aria-expanded="false">
-        <span class="hamburger__bar"></span>
-        <span class="hamburger__bar"></span>
-        <span class="hamburger__bar"></span>
+      <button class="hamburger" aria-label="メニュー" aria-expanded="false">
+        <span class="hamburger__bar"></span><span class="hamburger__bar"></span><span class="hamburger__bar"></span>
       </button>
     </div>
   </header>
-  <nav class="mobile-menu" aria-label="モバイルナビゲーション">
-    <a href="index.html" class="mobile-menu__link">Home</a>
-    <a href="about.html" class="mobile-menu__link">About</a>
-    <a href="career.html" class="mobile-menu__link">Career</a>
-    <a href="message.html" class="mobile-menu__link">Message</a>
-    <a href="oykot.html" class="mobile-menu__link">OYKOT</a>
-    <a href="media.html" class="mobile-menu__link">Media</a>
-    <a href="contact.html" class="mobile-menu__link">Contact</a>
-    <a href="links.html" class="mobile-menu__link">Links</a>
-  </nav>
+  <nav class="mobile-menu"><a href="index.html" class="mobile-menu__link">Home</a><a href="story.html" class="mobile-menu__link">Story</a><a href="works.html" class="mobile-menu__link">Works</a><a href="oykot.html" class="mobile-menu__link">OYKOT</a><a href="contact.html" class="mobile-menu__link">Contact</a></nav>
 
   <main class="page-wrapper">
 
     <!-- PAGE HERO -->
-    <section class="page-hero">
-      <div class="page-hero__content fade-in">
-        <p class="page-hero__en">Contact</p>
-        <h1 class="page-hero__title">お問い合わせ</h1>
-        <p class="page-hero__subtitle">出演依頼・MC依頼・取材・OYKOT相談など、お気軽にどうぞ</p>
+    <section class="page-hero page-hero--dark grad-dark" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="page-hero__content">
+          <span class="page-hero__kicker">Contact</span>
+          <h1 class="page-hero__title" id="contact-heading">お問い合わせ</h1>
+          <p class="page-hero__sub">出演依頼・MC・取材・OYKOT相談、なんでもどうぞ。</p>
+        </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="section" aria-labelledby="contact-heading">
+    <!-- CONTACT FORM -->
+    <section class="section" aria-labelledby="form-heading">
       <div class="container">
-        <div class="grid grid--2" style="gap:var(--space-3xl); align-items:start;">
+        <div class="contact-split">
 
-          <!-- LEFT: INFO -->
-          <div class="fade-in">
-            <h2 id="contact-heading" style="font-size:clamp(1.5rem, 3vw, 2rem); margin-bottom:var(--space-md);">ご相談はこちらから</h2>
-            <p style="margin-bottom:var(--space-xl);">
-              出演依頼・MC・取材・OYKOT事業に関するご相談、SNSコラボ、その他なんでもお気軽にお問い合わせください。<br>
-              通常、3営業日以内にご返信いたします。
-            </p>
+          <!-- INFO -->
+          <div class="reveal">
+            <h2 id="form-heading" style="font-size:clamp(1.4rem,2.5vw,2rem); font-weight:300; color:var(--navy); margin-bottom:var(--space-lg);">ご相談はこちらから</h2>
+            <p style="margin-bottom:var(--space-xl); font-size:0.93rem; line-height:1.9;">通常3営業日以内にご返信します。お急ぎの場合は SNS DM もご利用ください。</p>
 
-            <div style="margin-bottom:var(--space-lg);">
-              <p style="font-family:var(--font-en); font-size:0.72rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--blue); margin-bottom:0.4rem;">Email</p>
-              <a href="mailto:contact@moriyuka.com" style="font-size:1rem; color:var(--navy);">contact@moriyuka.com</a>
+            <div class="contact-info__item">
+              <span class="contact-info__label">Email</span>
+              <p class="contact-info__val"><a href="mailto:contact@moriyuka.com">contact@moriyuka.com</a></p>
             </div>
 
-            <div style="margin-bottom:var(--space-xl);">
-              <p style="font-family:var(--font-en); font-size:0.72rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--blue); margin-bottom:var(--space-sm);">Inquiry Types</p>
-              <ul style="display:flex; flex-direction:column; gap:0.5rem;">
-                <li style="font-size:0.9rem; color:var(--gray-dark);">◆ 出演・演技依頼（映像・舞台・CM等）</li>
-                <li style="font-size:0.9rem; color:var(--gray-dark);">◆ MC・司会依頼（イベント・式典・配信等）</li>
-                <li style="font-size:0.9rem; color:var(--gray-dark);">◆ 取材・インタビュー・コメント提供</li>
-                <li style="font-size:0.9rem; color:var(--gray-dark);">◆ OYKOT事業・連携・協賛のご相談</li>
-                <li style="font-size:0.9rem; color:var(--gray-dark);">◆ 執筆・コラム・寄稿依頼</li>
-                <li style="font-size:0.9rem; color:var(--gray-dark);">◆ 登壇・講演・ワークショップ依頼</li>
-                <li style="font-size:0.9rem; color:var(--gray-dark);">◆ その他なんでも</li>
+            <div class="contact-info__item">
+              <span class="contact-info__label">お問い合わせ種別</span>
+              <ul class="inquiry-list">
+                <li>出演・演技依頼（映像・舞台・CM）</li>
+                <li>MC・司会依頼（イベント・配信・式典）</li>
+                <li>取材・インタビュー・コメント提供</li>
+                <li>OYKOT事業・連携・協賛のご相談</li>
+                <li>執筆・コラム・寄稿依頼</li>
+                <li>登壇・講演・ワークショップ依頼</li>
+                <li>若手演者のキャリア相談</li>
               </ul>
             </div>
 
-            <div style="background-color:var(--gray); padding:var(--space-md); border-radius:8px; border-left:3px solid var(--light-blue);">
-              <p style="font-size:0.85rem; color:var(--gray-dark); margin:0; line-height:1.8;">
-                ※ 若手演者からのご相談も大歓迎です。<br>
-                演技・MC・ライターとしてのキャリア相談、<br>
-                OYKOT育成プログラムへの参加相談など、<br>
-                まずは気軽にメッセージをください。
-              </p>
+            <div style="background:var(--off-white); padding:var(--space-md); border-radius:4px; border-left:3px solid var(--light-blue); margin-top:var(--space-lg);">
+              <p style="font-size:0.84rem; color:var(--gray-dark); margin:0; line-height:1.9;">※ 若手演者からの相談も大歓迎です。演技・MC・ライターとしてのキャリア相談や OYKOT 育成プログラムへの参加相談など、まず気軽にメッセージを。</p>
             </div>
           </div>
 
-          <!-- RIGHT: FORM -->
-          <div class="fade-in delay-2">
-            <div class="contact-wrap" style="max-width:100%;">
-              <div id="form-success" class="form-msg success" role="alert" aria-live="polite"></div>
-              <div id="form-error" class="form-msg error" role="alert" aria-live="polite"></div>
+          <!-- FORM -->
+          <div class="reveal" style="transition-delay:0.15s;">
+            <div id="form-success" class="form-notice success" role="alert" aria-live="polite"></div>
+            <div id="form-error"   class="form-notice error"   role="alert" aria-live="polite"></div>
 
-              <form id="contact-form" novalidate>
-                <div class="form-group">
-                  <label for="category" class="form-label">
-                    お問い合わせ種別<span class="req" aria-label="必須">*</span>
-                  </label>
-                  <select id="category" name="category" class="form-select" required>
-                    <option value="">選択してください</option>
-                    <option value="performance">出演・演技依頼</option>
-                    <option value="mc">MC・司会依頼</option>
-                    <option value="press">取材・インタビュー</option>
-                    <option value="oykot">OYKOT事業・連携</option>
-                    <option value="writing">執筆・寄稿依頼</option>
-                    <option value="lecture">登壇・講演依頼</option>
-                    <option value="career">キャリア相談（若手演者）</option>
-                    <option value="other">その他</option>
-                  </select>
-                </div>
-
-                <div class="form-group">
-                  <label for="name" class="form-label">
-                    お名前<span class="req" aria-label="必須">*</span>
-                  </label>
-                  <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    class="form-input"
-                    placeholder="山田 花子"
-                    required
-                    autocomplete="name"
-                  >
-                </div>
-
-                <div class="form-group">
-                  <label for="organization" class="form-label">
-                    会社名・団体名
-                  </label>
-                  <input
-                    type="text"
-                    id="organization"
-                    name="organization"
-                    class="form-input"
-                    placeholder="株式会社〇〇 / 個人の場合は不要"
-                    autocomplete="organization"
-                  >
-                </div>
-
-                <div class="form-group">
-                  <label for="email" class="form-label">
-                    メールアドレス<span class="req" aria-label="必須">*</span>
-                  </label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    class="form-input"
-                    placeholder="example@email.com"
-                    required
-                    autocomplete="email"
-                  >
-                </div>
-
-                <div class="form-group">
-                  <label for="message" class="form-label">
-                    お問い合わせ内容<span class="req" aria-label="必須">*</span>
-                  </label>
-                  <textarea
-                    id="message"
-                    name="message"
-                    class="form-textarea"
-                    placeholder="ご依頼の概要・日程・ご予算感など、お気軽にご記入ください。"
-                    required
-                  ></textarea>
-                </div>
-
-                <div class="form-group" style="margin-bottom:var(--space-md);">
-                  <label style="display:flex; align-items:flex-start; gap:0.6rem; cursor:pointer; font-size:0.85rem; color:var(--gray-dark);">
-                    <input type="checkbox" name="agree" required style="margin-top:0.2rem; flex-shrink:0; accent-color:var(--blue);">
-                    <span>
-                      <a href="#" style="color:var(--blue);">プライバシーポリシー</a>に同意する
-                      <span class="req" aria-label="必須">*</span>
-                    </span>
-                  </label>
-                </div>
-
-                <button type="submit" class="form-submit">送信する</button>
-              </form>
-            </div>
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="category" class="form-label">お問い合わせ種別<span class="req">*</span></label>
+                <select id="category" name="category" class="form-select" required>
+                  <option value="">選択してください</option>
+                  <option value="performance">出演・演技依頼</option>
+                  <option value="mc">MC・司会依頼</option>
+                  <option value="press">取材・インタビュー</option>
+                  <option value="oykot">OYKOT事業・連携</option>
+                  <option value="writing">執筆・寄稿依頼</option>
+                  <option value="lecture">登壇・講演依頼</option>
+                  <option value="career">キャリア相談</option>
+                  <option value="other">その他</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="name" class="form-label">お名前<span class="req">*</span></label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="山田 花子" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="org" class="form-label">会社名・団体名</label>
+                <input type="text" id="org" name="organization" class="form-input" placeholder="株式会社〇〇（個人の場合は不要）" autocomplete="organization">
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">メールアドレス<span class="req">*</span></label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="example@email.com" required autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label">お問い合わせ内容<span class="req">*</span></label>
+                <textarea id="message" name="message" class="form-textarea" placeholder="ご依頼の概要・日程・ご予算感など、お気軽にご記入ください。" required></textarea>
+              </div>
+              <div class="form-group" style="margin-bottom:var(--space-md);">
+                <label style="display:flex;align-items:flex-start;gap:0.6rem;cursor:pointer;font-size:0.84rem;color:var(--gray-dark);">
+                  <input type="checkbox" name="agree" required style="margin-top:0.2rem;flex-shrink:0;accent-color:var(--blue);">
+                  <span>プライバシーポリシーに同意する<span class="req">*</span></span>
+                </label>
+              </div>
+              <button type="submit" class="form-submit btn--magnetic">送信する</button>
+            </form>
           </div>
 
         </div>
+      </div>
+    </section>
+
+    <!-- LINKS -->
+    <section class="section section--gray" id="links" aria-labelledby="links-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-head__kicker">Links</span>
+          <h2 id="links-heading">SNS &amp; リンク</h2>
+          <div class="section-head__line"></div>
+        </div>
+
+        <div class="links-section reveal">
+          <span class="links-section__label">Social Media</span>
+          <div class="links-row stagger">
+            <a href="#" class="link-btn reveal" target="_blank" rel="noopener">
+              <div class="link-btn__icon link-icon-ig" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="white" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="white" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="white"/></svg>
+              </div>
+              <span class="link-btn__name">Instagram</span>
+              <span class="link-btn__meta">5,890 followers</span>
+            </a>
+            <a href="#" class="link-btn reveal" target="_blank" rel="noopener">
+              <div class="link-btn__icon link-icon-x" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.737l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </div>
+              <span class="link-btn__name">X (Twitter)</span>
+              <span class="link-btn__meta">2,840 followers</span>
+            </a>
+            <a href="#" class="link-btn reveal" target="_blank" rel="noopener">
+              <div class="link-btn__icon link-icon-yt" aria-hidden="true">
+                <svg width="24" height="18" viewBox="0 0 24 18" fill="none"><path d="M23.5 2.8A3 3 0 0021.3.5C19.4 0 12 0 12 0S4.6 0 2.7.5A3 3 0 00.5 2.8C0 4.7 0 9 0 9s0 4.3.5 6.2A3 3 0 002.7 17.5C4.6 18 12 18 12 18s7.4 0 9.3-.5a3 3 0 002.2-2.3C24 13.3 24 9 24 9s0-4.3-.5-6.2zM9.75 12.75V5.25L16.5 9l-6.75 3.75z" fill="white"/></svg>
+              </div>
+              <span class="link-btn__name">YouTube</span>
+              <span class="link-btn__meta">動画・Vlog</span>
+            </a>
+            <a href="#" class="link-btn reveal" target="_blank" rel="noopener">
+              <div class="link-btn__icon link-icon-note" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="rgba(255,255,255,0.2)"/><text x="7.5" y="17" font-size="14" fill="white" font-weight="bold" font-family="serif">n</text></svg>
+              </div>
+              <span class="link-btn__name">note</span>
+              <span class="link-btn__meta">エッセイ・コラム</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="links-section reveal" style="transition-delay:0.2s;">
+          <span class="links-section__label">Agency Profile</span>
+          <div class="links-row" style="grid-template-columns:repeat(2,1fr);">
+            <a href="#" class="link-btn" target="_blank" rel="noopener">
+              <div class="link-btn__icon link-icon-milc" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2L20 8V16L12 22L4 16V8L12 2Z" stroke="white" stroke-width="1.5"/></svg>
+              </div>
+              <span class="link-btn__name">milcagent</span>
+              <span class="link-btn__meta">俳優事務所登録</span>
+            </a>
+            <a href="#" class="link-btn" target="_blank" rel="noopener">
+              <div class="link-btn__icon link-icon-amity" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="white" stroke-width="1.5"/><path d="M8 12h8M12 8v8" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <span class="link-btn__name">Amity Promotion</span>
+              <span class="link-btn__meta">MC事務所登録</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="links-section reveal" style="transition-delay:0.3s;">
+          <span class="links-section__label">Other</span>
+          <div class="links-row" style="grid-template-columns:repeat(2,1fr);">
+            <a href="#" class="link-btn" target="_blank" rel="noopener">
+              <div class="link-btn__icon link-icon-cf" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              </div>
+              <span class="link-btn__name">クラウドファンディング</span>
+              <span class="link-btn__meta">OYKOT支援</span>
+            </a>
+            <a href="works.html" class="link-btn">
+              <div class="link-btn__icon link-icon-web" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="white" stroke-width="1.5"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20" stroke="white" stroke-width="1.5"/></svg>
+              </div>
+              <span class="link-btn__name">ブログ・記事</span>
+              <span class="link-btn__meta">Works 一覧へ</span>
+            </a>
+          </div>
+        </div>
+
       </div>
     </section>
 
   </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
-      <div class="footer__inner">
-        <div class="footer__brand">
-          <p class="footer__logo">もりゆか</p>
-          <p class="footer__tagline">演じることで、生きていく。</p>
-          <a href="mailto:contact@moriyuka.com" class="footer__email">contact@moriyuka.com</a>
-        </div>
-        <div>
-          <p class="footer__col-title">Pages</p>
-          <nav class="footer__nav">
-            <a href="about.html">About</a>
-            <a href="career.html">Career</a>
-            <a href="message.html">Message</a>
-            <a href="oykot.html">OYKOT</a>
-            <a href="media.html">Media</a>
-            <a href="contact.html">Contact</a>
-            <a href="blog.html">Blog</a>
-          </nav>
-        </div>
-        <div>
-          <p class="footer__col-title">Follow</p>
-          <div class="footer__sns">
-            <a href="links.html">Instagram</a>
-            <a href="links.html">X (Twitter)</a>
-            <a href="links.html">YouTube</a>
-            <a href="links.html">note</a>
-          </div>
-        </div>
+      <div class="footer__grid">
+        <div><p class="footer__logo">もりゆか</p><p class="footer__tagline">演じることで、生きていく。</p><a href="mailto:contact@moriyuka.com" class="footer__email">contact@moriyuka.com</a></div>
+        <div><span class="footer__col-label">Pages</span><nav class="footer__nav"><a href="story.html">Story</a><a href="works.html">Works</a><a href="oykot.html">OYKOT</a><a href="contact.html">Contact</a></nav></div>
+        <div><span class="footer__col-label">Follow</span><div class="footer__sns"><a href="#links">Instagram</a><a href="#links">X (Twitter)</a><a href="#links">YouTube</a><a href="#links">note</a></div></div>
       </div>
       <p class="footer__bottom">© 2026 Moriyuka. All rights reserved.</p>
     </div>

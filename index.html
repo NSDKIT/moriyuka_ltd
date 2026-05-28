@@ -4,32 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>もりゆか — 俳優・MC・ライター・OYKOT代表</title>
-  <meta name="description" content="俳優・MC・ライター・OYKOT代表もりゆかの公式サイト。演じることで、生きていく。地域から次世代エンタメを開拓する。">
-  <meta property="og:title" content="もりゆか — 俳優・MC・ライター・OYKOT代表">
-  <meta property="og:description" content="演じることで、生きていく。地域から次世代エンタメを開拓する。">
-  <meta property="og:type" content="website">
+  <meta name="description" content="演じることで、生きていく。俳優・MC・ライター・OYKOT代表もりゆかの公式サイト。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400&family=Noto+Sans+JP:wght@300;400&family=Work+Sans:wght@100;200;300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body data-page="dark">
 
-  <!-- HEADER -->
-  <header class="header" role="banner">
+  <header class="header is-top">
     <div class="header__inner">
       <a href="index.html" class="header__logo">もりゆか</a>
-      <nav class="nav" role="navigation" aria-label="メインナビゲーション">
-        <a href="index.html" class="nav__link">Home</a>
-        <a href="about.html" class="nav__link">About</a>
-        <a href="career.html" class="nav__link">Career</a>
-        <a href="message.html" class="nav__link">Message</a>
-        <a href="oykot.html" class="nav__link">OYKOT</a>
-        <a href="media.html" class="nav__link">Media</a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a href="index.html"   class="nav__link">Home</a>
+        <a href="story.html"   class="nav__link">Story</a>
+        <a href="works.html"   class="nav__link">Works</a>
+        <a href="oykot.html"   class="nav__link">OYKOT</a>
         <a href="contact.html" class="nav__link">Contact</a>
-        <a href="links.html" class="nav__link">Links</a>
       </nav>
-      <button class="hamburger" aria-label="メニューを開く" aria-expanded="false">
+      <button class="hamburger" aria-label="メニュー" aria-expanded="false">
         <span class="hamburger__bar"></span>
         <span class="hamburger__bar"></span>
         <span class="hamburger__bar"></span>
@@ -37,157 +30,218 @@
     </div>
   </header>
 
-  <!-- MOBILE MENU -->
-  <nav class="mobile-menu" aria-label="モバイルナビゲーション">
-    <a href="index.html" class="mobile-menu__link">Home</a>
-    <a href="about.html" class="mobile-menu__link">About</a>
-    <a href="career.html" class="mobile-menu__link">Career</a>
-    <a href="message.html" class="mobile-menu__link">Message</a>
-    <a href="oykot.html" class="mobile-menu__link">OYKOT</a>
-    <a href="media.html" class="mobile-menu__link">Media</a>
+  <nav class="mobile-menu" aria-label="モバイルナビ">
+    <a href="index.html"   class="mobile-menu__link">Home</a>
+    <a href="story.html"   class="mobile-menu__link">Story</a>
+    <a href="works.html"   class="mobile-menu__link">Works</a>
+    <a href="oykot.html"   class="mobile-menu__link">OYKOT</a>
     <a href="contact.html" class="mobile-menu__link">Contact</a>
-    <a href="links.html" class="mobile-menu__link">Links</a>
   </nav>
 
-  <main class="page-wrapper">
+  <main>
 
-    <!-- HERO -->
-    <section class="hero" aria-label="ヒーロー">
-      <div class="hero__bg" aria-hidden="true">
+    <!-- ===== HERO ===== -->
+    <section class="hero grad-dark" aria-label="ヒーロー">
+      <div class="hero__bg-img" aria-hidden="true">
         <img src="images/hero-moriyuka.jpg" alt="" style="display:none;" onerror="this.style.display='none'">
       </div>
       <div class="hero__overlay" aria-hidden="true"></div>
-      <div class="hero__content container--lg">
-        <div class="hero__inner fade-in">
-          <p class="hero__eyebrow">Actor / MC / Writer / OYKOT Representative</p>
+      <div class="hero__content">
+        <div class="hero__inner">
+          <span class="hero__kicker">Actor / MC / Writer / OYKOT Representative</span>
           <h1 class="hero__title">
-            演じることで、<br>生きていく。
-            <em>もりゆか — Moriyuka</em>
+            <div class="ln"><div class="ln-i">演じることで、</div></div>
+            <div class="ln"><div class="ln-i">生きていく。</div></div>
           </h1>
-          <p class="hero__desc">
+          <p class="hero__sub">
             俳優として。MCとして。ライターとして。<br>
-            地域から次世代エンタメの可能性を切り開く、<br>
-            クリエイターであり開拓者。
+            地域から次世代エンタメを切り開く、<br>
+            クリエイターでありプロデューサー。
           </p>
-          <div class="hero__buttons">
-            <a href="about.html" class="btn btn--primary">もりゆかを知る</a>
-            <a href="contact.html" class="btn btn--light">お問い合わせ</a>
+          <div class="hero__btns">
+            <a href="story.html"   class="btn btn--primary btn--magnetic">ストーリーを読む</a>
+            <a href="contact.html" class="btn btn--ghost  btn--magnetic">お問い合わせ</a>
           </div>
         </div>
       </div>
-      <button class="hero__scroll" aria-label="下にスクロール">
-        <span>Scroll</span>
-        <span class="hero__scroll-line" aria-hidden="true"></span>
+      <button class="hero__scroll-hint" aria-label="スクロール">
+        <span class="hero__scroll-text">Scroll</span>
+        <span class="hero__scroll-bar" aria-hidden="true"></span>
       </button>
     </section>
 
-    <!-- FEATURE CARDS -->
-    <section class="section" aria-labelledby="activities-heading">
-      <div class="container">
-        <div class="section-header fade-in">
-          <p class="section-header__en">Activities</p>
-          <h2 id="activities-heading">3つの活動領域</h2>
-          <p>俳優・MC・ライターとして複数の顔を持ち、<br>OYKOTを通じて次世代エンタメを創造する。</p>
-          <div class="section-header__line"></div>
-        </div>
-        <div class="feature-cards">
-          <article class="feature-card fade-in delay-1">
-            <p class="feature-card__num">01 — Performer</p>
-            <h3 class="feature-card__title">俳優・演者</h3>
-            <p class="feature-card__text">
-              舞台・映像・地域イベントを中心に活動。「演じる」という行為を通じて、人と人をつなぐ感動体験を届けている。milcagent・Amity Promotionに所属。
-            </p>
-            <a href="career.html" class="feature-card__link">キャリアを見る →</a>
-          </article>
-          <article class="feature-card fade-in delay-2">
-            <p class="feature-card__num">02 — MC</p>
-            <h3 class="feature-card__title">MC・司会</h3>
-            <p class="feature-card__text">
-              地域フェスティバル・企業イベント・行政主催行事など幅広いシーンで司会を務める。その場の空気を読み、観客と一体になる進行が強み。
-            </p>
-            <a href="career.html" class="feature-card__link">実績を見る →</a>
-          </article>
-          <article class="feature-card fade-in delay-3">
-            <p class="feature-card__num">03 — Creator</p>
-            <h3 class="feature-card__title">ライター・OYKOT代表</h3>
-            <p class="feature-card__text">
-              エンタメ・地域・AI時代の表現について執筆。また、次世代演者の育成・権利保護を目指す事業体OYKOTの代表として活動している。
-            </p>
-            <a href="oykot.html" class="feature-card__link">OYKOTとは →</a>
-          </article>
-        </div>
-      </div>
-    </section>
+    <!-- ===== ACTIVITY STRIPS ===== -->
+    <div class="strips" aria-label="活動領域">
 
-    <!-- ABOUT PREVIEW -->
-    <section class="section section--gray" aria-labelledby="about-preview-heading">
-      <div class="container container--sm">
-        <div class="section-header fade-in">
-          <p class="section-header__en">About</p>
-          <h2 id="about-preview-heading">人と地域をつなぐ、<br>エンタメの力を信じて</h2>
-          <div class="section-header__line"></div>
+      <a href="works.html?cat=performance" class="strip">
+        <div class="strip__visual">
+          <div class="strip__visual-bg ph ph--strip1" role="img" aria-label="舞台・映像"></div>
+          <div class="strip__visual-overlay" aria-hidden="true"></div>
+          <span class="strip__num">01</span>
         </div>
-        <div class="fade-in">
-          <p style="text-align:center; font-size:1rem; line-height:2; color:var(--gray-dark); margin-bottom:var(--space-lg);">
-            地方のエンタメ業界で生き抜いてきた経験が、今の自分を作った。<br>
-            俳優としての表現力と、MC・ライターとしての発信力を掛け合わせ、<br>
-            OYKOTという形で次世代の演者を支える仕組みをつくっている。<br>
-            AI時代だからこそ、人間の表現には価値があると信じている。
-          </p>
-          <div style="text-align:center;">
-            <a href="about.html" class="btn btn--primary">もっと読む</a>
+        <div class="strip__text strip__text--light">
+          <span class="strip__kicker reveal">Performer</span>
+          <h2 class="strip__title reveal">俳優・演者</h2>
+          <p class="strip__desc reveal">舞台・映像・CM。演じることの本質を問い続け、地域から全国へ向けて発信する。milcagent・Amity Promotion 所属。</p>
+          <span class="strip__arrow reveal">詳細を見る</span>
+        </div>
+      </a>
+
+      <a href="works.html?cat=mc" class="strip">
+        <div class="strip__text strip__text--dark">
+          <span class="strip__kicker reveal">MC / Host</span>
+          <h2 class="strip__title reveal" style="color:var(--white);">MC・司会</h2>
+          <p class="strip__desc reveal" style="color:rgba(255,255,255,0.7);">地域フェス・行政イベント・企業式典。場の空気を読み、観客と一体になる進行が真骨頂。累計80件以上の実績。</p>
+          <span class="strip__arrow reveal">詳細を見る</span>
+        </div>
+        <div class="strip__visual">
+          <div class="strip__visual-bg ph ph--strip2" role="img" aria-label="MC・司会"></div>
+          <div class="strip__visual-overlay" aria-hidden="true"></div>
+          <span class="strip__num">02</span>
+        </div>
+      </a>
+
+      <a href="works.html?cat=writer" class="strip">
+        <div class="strip__visual">
+          <div class="strip__visual-bg ph ph--strip3" role="img" aria-label="ライター・OYKOT"></div>
+          <div class="strip__visual-overlay" aria-hidden="true"></div>
+          <span class="strip__num">03</span>
+        </div>
+        <div class="strip__text strip__text--light">
+          <span class="strip__kicker reveal">Writer / Producer</span>
+          <h2 class="strip__title reveal">ライター・OYKOT代表</h2>
+          <p class="strip__desc reveal">エンタメ・地域・AI時代の表現について執筆。OYKOTを通じて次世代演者の育成と権利保護に取り組む。</p>
+          <span class="strip__arrow reveal">詳細を見る</span>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats-section" aria-labelledby="stats-heading">
+      <div class="container">
+        <div class="section-head section-head--center reveal" style="margin-bottom:var(--space-3xl);">
+          <span class="section-head__kicker section-head__kicker--light">Numbers</span>
+          <h2 id="stats-heading" style="color:var(--white); font-size:clamp(1.4rem,2.5vw,2rem);">積み重ねてきた実績</h2>
+          <div class="section-head__line" style="margin:var(--space-sm) auto 0;"></div>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <div class="stat-num"><span data-count="30">0</span><span class="stat-unit">+</span></div>
+            <p class="stat-label">出演作品数</p>
+          </div>
+          <div class="stat-item reveal" style="transition-delay:0.15s;">
+            <div class="stat-num"><span data-count="80">0</span><span class="stat-unit">+</span></div>
+            <p class="stat-label">MC・司会 担当件数</p>
+          </div>
+          <div class="stat-item reveal" style="transition-delay:0.3s;">
+            <div class="stat-num"><span data-count="8700">0</span><span class="stat-unit">+</span></div>
+            <p class="stat-label">SNS 総フォロワー</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="home-cta" aria-labelledby="cta-heading">
+    <!-- ===== OYKOT TEASER ===== -->
+    <section class="oykot-teaser grad-dark" aria-labelledby="oykot-teaser-heading">
+      <span class="oykot-teaser__wordmark" aria-hidden="true">OYKOT</span>
       <div class="container">
-        <div class="fade-in">
-          <h2 id="cta-heading">ご一緒しませんか？</h2>
-          <p>
-            出演依頼・MC依頼・取材・OYKOT事業に関するご相談など、<br>
+        <div class="oykot-teaser__content">
+          <span class="oykot-teaser__label reveal">Est. 2022 — Entertainment × Region × AI</span>
+          <h2 class="oykot-teaser__title reveal">
+            地域から世界へ。<br>
+            次世代エンタメの<br>
+            <em>可能性を、拓く。</em>
+          </h2>
+          <a href="oykot.html" class="btn btn--ghost btn--magnetic reveal">OYKOTについて</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WORKS PREVIEW ===== -->
+    <section class="section" aria-labelledby="works-preview-heading">
+      <div class="container--lg" style="padding:0 var(--space-lg);">
+        <div class="section-head reveal" style="margin-bottom:var(--space-2xl);">
+          <span class="section-head__kicker">Latest Works</span>
+          <h2 id="works-preview-heading">最新の仕事</h2>
+          <div class="section-head__line"></div>
+        </div>
+        <div class="works-preview stagger">
+          <a href="works.html" class="work-card tilt reveal">
+            <div class="work-card__bg ph ph--w"></div>
+            <div class="work-card__overlay"></div>
+            <div class="work-card__body">
+              <p class="work-card__cat">映像 / Film</p>
+              <h3 class="work-card__title">短編映画「波際」主演</h3>
+              <p class="work-card__year">2025</p>
+            </div>
+          </a>
+          <a href="works.html" class="work-card tilt reveal">
+            <div class="work-card__bg ph ph--m"></div>
+            <div class="work-card__overlay"></div>
+            <div class="work-card__body">
+              <p class="work-card__cat">Media / Interview</p>
+              <h3 class="work-card__title">地域情報誌 インタビュー掲載</h3>
+              <p class="work-card__year">2026</p>
+            </div>
+          </a>
+          <a href="works.html" class="work-card tilt reveal">
+            <div class="work-card__bg ph ph--b"></div>
+            <div class="work-card__overlay"></div>
+            <div class="work-card__body">
+              <p class="work-card__cat">Article / note</p>
+              <h3 class="work-card__title">AIが演者の声を「学習」する時代</h3>
+              <p class="work-card__year">2026.05</p>
+            </div>
+          </a>
+        </div>
+        <div class="reveal" style="text-align:center; margin-top:var(--space-2xl);">
+          <a href="works.html" class="btn btn--outline btn--magnetic">すべての実績を見る</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section section--dark" style="text-align:center;" aria-labelledby="cta-heading">
+      <div class="container container--sm">
+        <div class="reveal">
+          <span style="font-family:var(--font-en); font-size:0.66rem; letter-spacing:0.35em; text-transform:uppercase; color:var(--blue); display:block; margin-bottom:var(--space-sm);">Get in Touch</span>
+          <h2 id="cta-heading" style="font-size:clamp(1.8rem,3.5vw,2.8rem); font-weight:200; color:var(--white); margin-bottom:var(--space-md);">ご一緒しませんか？</h2>
+          <p style="color:rgba(200,221,245,0.65); margin-bottom:var(--space-xl);">
+            出演依頼・MC依頼・取材・OYKOT事業相談など、<br>
             お気軽にご連絡ください。
           </p>
-          <div class="home-cta__buttons">
-            <a href="contact.html" class="btn btn--primary">お問い合わせ</a>
-            <a href="links.html" class="btn btn--light">SNS・リンク一覧</a>
-          </div>
+          <a href="contact.html" class="btn btn--primary btn--magnetic">お問い合わせ</a>
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
-      <div class="footer__inner">
-        <div class="footer__brand">
+      <div class="footer__grid">
+        <div>
           <p class="footer__logo">もりゆか</p>
           <p class="footer__tagline">演じることで、生きていく。</p>
           <a href="mailto:contact@moriyuka.com" class="footer__email">contact@moriyuka.com</a>
         </div>
         <div>
-          <p class="footer__col-title">Pages</p>
+          <span class="footer__col-label">Pages</span>
           <nav class="footer__nav">
-            <a href="about.html">About</a>
-            <a href="career.html">Career</a>
-            <a href="message.html">Message</a>
+            <a href="story.html">Story</a>
+            <a href="works.html">Works</a>
             <a href="oykot.html">OYKOT</a>
-            <a href="media.html">Media</a>
             <a href="contact.html">Contact</a>
-            <a href="blog.html">Blog</a>
           </nav>
         </div>
         <div>
-          <p class="footer__col-title">Follow</p>
+          <span class="footer__col-label">Follow</span>
           <div class="footer__sns">
-            <a href="links.html">Instagram</a>
-            <a href="links.html">X (Twitter)</a>
-            <a href="links.html">YouTube</a>
-            <a href="links.html">note</a>
+            <a href="contact.html#links">Instagram</a>
+            <a href="contact.html#links">X (Twitter)</a>
+            <a href="contact.html#links">YouTube</a>
+            <a href="contact.html#links">note</a>
           </div>
         </div>
       </div>

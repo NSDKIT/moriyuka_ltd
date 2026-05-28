@@ -4,95 +4,82 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OYKOT — もりゆか</title>
-  <meta name="description" content="OYKOT — 次世代演者の育成・権利保護・AI時代のエンタメ倫理確立を目指す事業体。地域から世界へ。">
+  <meta name="description" content="OYKOT — 次世代演者の育成・権利保護・AI時代のエンタメ倫理確立を目指す事業体。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400&family=Noto+Sans+JP:wght@300;400&family=Work+Sans:wght@100;200;300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body data-page="dark">
 
-  <!-- HEADER -->
-  <header class="header" role="banner">
+  <header class="header is-top">
     <div class="header__inner">
       <a href="index.html" class="header__logo">もりゆか</a>
-      <nav class="nav" role="navigation" aria-label="メインナビゲーション">
-        <a href="index.html" class="nav__link">Home</a>
-        <a href="about.html" class="nav__link">About</a>
-        <a href="career.html" class="nav__link">Career</a>
-        <a href="message.html" class="nav__link">Message</a>
-        <a href="oykot.html" class="nav__link">OYKOT</a>
-        <a href="media.html" class="nav__link">Media</a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a href="index.html"   class="nav__link">Home</a>
+        <a href="story.html"   class="nav__link">Story</a>
+        <a href="works.html"   class="nav__link">Works</a>
+        <a href="oykot.html"   class="nav__link">OYKOT</a>
         <a href="contact.html" class="nav__link">Contact</a>
-        <a href="links.html" class="nav__link">Links</a>
       </nav>
-      <button class="hamburger" aria-label="メニューを開く" aria-expanded="false">
-        <span class="hamburger__bar"></span>
-        <span class="hamburger__bar"></span>
-        <span class="hamburger__bar"></span>
+      <button class="hamburger" aria-label="メニュー" aria-expanded="false">
+        <span class="hamburger__bar"></span><span class="hamburger__bar"></span><span class="hamburger__bar"></span>
       </button>
     </div>
   </header>
-  <nav class="mobile-menu" aria-label="モバイルナビゲーション">
-    <a href="index.html" class="mobile-menu__link">Home</a>
-    <a href="about.html" class="mobile-menu__link">About</a>
-    <a href="career.html" class="mobile-menu__link">Career</a>
-    <a href="message.html" class="mobile-menu__link">Message</a>
-    <a href="oykot.html" class="mobile-menu__link">OYKOT</a>
-    <a href="media.html" class="mobile-menu__link">Media</a>
-    <a href="contact.html" class="mobile-menu__link">Contact</a>
-    <a href="links.html" class="mobile-menu__link">Links</a>
-  </nav>
+  <nav class="mobile-menu"><a href="index.html" class="mobile-menu__link">Home</a><a href="story.html" class="mobile-menu__link">Story</a><a href="works.html" class="mobile-menu__link">Works</a><a href="oykot.html" class="mobile-menu__link">OYKOT</a><a href="contact.html" class="mobile-menu__link">Contact</a></nav>
 
   <main class="page-wrapper">
 
     <!-- OYKOT HERO -->
-    <section class="oykot-intro" aria-labelledby="oykot-heading">
+    <section class="oykot-hero grad-dark" aria-labelledby="oykot-heading">
+      <span class="oykot-hero__wordmark" aria-hidden="true">OYKOT</span>
       <div class="container">
-        <div class="fade-in">
-          <p style="font-family:var(--font-en); font-size:0.7rem; letter-spacing:0.35em; text-transform:uppercase; color:var(--blue); margin-bottom:0.5rem;">Est. 2022</p>
-          <h1 id="oykot-heading">OYKOT</h1>
-          <p style="font-size:1.1rem; color:rgba(200,221,245,0.9); max-width:680px; margin:var(--space-sm) auto var(--space-lg); line-height:1.9;">
-            地域から世界へ、エンタメの新しい可能性を。<br>
-            次世代演者の育成・権利保護・AI時代の倫理確立に取り組む、<br>
-            もりゆかが代表を務める事業体。
+        <div class="oykot-hero__content">
+          <span class="oykot-hero__year">Est. 2022</span>
+          <h1 class="oykot-hero__title" id="oykot-heading">
+            <div class="ln"><div class="ln-i">地域から世界へ、</div></div>
+            <div class="ln"><div class="ln-i">エンタメを再定義。</div></div>
+          </h1>
+          <p class="oykot-hero__desc">
+            次世代演者の育成・権利保護・AI時代の倫理確立に取り組む事業体。もりゆかが代表を務める。
           </p>
-          <a href="contact.html" class="btn btn--light">OYKOTに相談する</a>
+          <a href="contact.html" class="btn btn--ghost btn--magnetic">OYKOTに相談する</a>
         </div>
       </div>
     </section>
 
-    <!-- INTRO TEXT -->
-    <section class="section" aria-labelledby="intro-heading">
+    <!-- WHAT IS OYKOT -->
+    <section class="section section--gray" aria-labelledby="what-heading">
       <div class="container container--sm">
-        <div class="section-header fade-in">
-          <p class="section-header__en">What is OYKOT</p>
-          <h2 id="intro-heading">OYKOTとは</h2>
-          <div class="section-header__line"></div>
+        <div class="section-head reveal">
+          <span class="section-head__kicker">About OYKOT</span>
+          <h2 id="what-heading">OYKOTとは</h2>
+          <div class="section-head__line"></div>
         </div>
-        <div class="fade-in">
+        <div class="reveal" style="transition-delay:0.1s;">
           <p>OYKOT（オイコット）は、2022年にもりゆかが設立した次世代エンタメ事業体です。</p>
-          <p>「On Your Knees, Open Tomorrow」——膝をつきながらも、明日を拓く。この姿勢が名前の由来です。どんな困難な状況にあっても、次の一歩を踏み出す力を持つ演者たちを支援することが、私たちの使命です。</p>
-          <p>若手演者の育成プログラム、AI時代における権利保護の仕組みづくり、そして地域エンタメの発信力強化——この三つの柱で、エンタメ業界の未来を変えていきます。</p>
+          <p style="margin-top:var(--space-sm);">「On Your Knees, Open Tomorrow」——膝をつきながらも、明日を拓く。どんな困難な状況にあっても次の一歩を踏み出す力を持つ演者たちを支援することが、私たちの使命です。</p>
+          <p style="margin-top:var(--space-sm);">若手演者の育成プログラム、AI時代における権利保護の仕組みづくり、地域エンタメの発信力強化——この三本柱で、エンタメ業界の未来を変えていきます。</p>
         </div>
       </div>
     </section>
 
-    <!-- VISION & MISSION -->
-    <section class="section section--gray" aria-labelledby="vm-heading">
+    <!-- VISION MISSION -->
+    <section class="section" aria-labelledby="vm-heading">
       <div class="container">
-        <div class="section-header fade-in">
-          <p class="section-header__en">Direction</p>
+        <div class="section-head reveal">
+          <span class="section-head__kicker">Direction</span>
           <h2 id="vm-heading">Vision &amp; Mission</h2>
-          <div class="section-header__line"></div>
+          <div class="section-head__line"></div>
         </div>
-        <div class="vm-grid fade-in">
-          <div class="vm-box">
+        <div class="vm-grid stagger">
+          <div class="vm-box reveal tilt">
             <p class="vm-box__tag">Vision</p>
             <h3 class="vm-box__title">地域から世界へ、<br>エンタメを再定義する</h3>
             <p>地方発信のエンタメが世界標準になる未来を描く。東京・大都市圏に依存しない、分散型エンタメエコシステムの構築。すべての地域に、夢を実現できる場所をつくる。</p>
           </div>
-          <div class="vm-box">
+          <div class="vm-box reveal tilt">
             <p class="vm-box__tag">Mission</p>
             <h3 class="vm-box__title">次世代演者が<br>安心して夢を追える環境を</h3>
             <p>若手演者の育成・キャリア支援・権利保護を三位一体で提供。AI時代にふさわしいエンタメ倫理ガイドラインの策定と普及。演者と制作・テクノロジー企業をつなぐプラットフォームの確立。</p>
@@ -102,38 +89,34 @@
     </section>
 
     <!-- VALUES -->
-    <section class="section" aria-labelledby="value-heading">
+    <section class="section section--dark" aria-labelledby="value-heading">
       <div class="container">
-        <div class="section-header fade-in">
-          <p class="section-header__en">Value</p>
+        <div class="section-head section-head--dark reveal">
+          <span class="section-head__kicker section-head__kicker--light">Value</span>
           <h2 id="value-heading">OYKOTが提供する価値</h2>
-          <div class="section-header__line"></div>
+          <div class="section-head__line"></div>
         </div>
-        <div class="grid grid--2 fade-in">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:var(--space-2xl);" class="reveal" style="transition-delay:0.1s;">
           <div>
-            <div class="value-group">
-              <h3 class="value-group__title">若手演者・クリエイター向け</h3>
-              <ul class="value-list">
-                <li>演技・MC・ライティングのスキル育成プログラム</li>
-                <li>AI時代の権利・著作権・肖像権に関する情報提供</li>
-                <li>業界ネットワークへのアクセス支援</li>
-                <li>地方在住でも参加できるオンライン／オフライン研修</li>
-                <li>先輩演者（もりゆかを含む）によるメンタリング</li>
-                <li>SNS・note活用による発信力強化のサポート</li>
-              </ul>
-            </div>
+            <p class="value-col__title" style="color:var(--light-blue);">若手演者・クリエイター向け</p>
+            <ul class="value-ul">
+              <li style="color:rgba(255,255,255,0.78);">演技・MC・ライティングのスキル育成プログラム</li>
+              <li style="color:rgba(255,255,255,0.78);">AI時代の権利・著作権・肖像権に関する情報提供</li>
+              <li style="color:rgba(255,255,255,0.78);">業界ネットワークへのアクセス支援</li>
+              <li style="color:rgba(255,255,255,0.78);">地方在住でも参加できるオンライン研修</li>
+              <li style="color:rgba(255,255,255,0.78);">先輩演者によるメンタリング</li>
+              <li style="color:rgba(255,255,255,0.78);">SNS・note活用による発信力強化</li>
+            </ul>
           </div>
           <div>
-            <div class="value-group">
-              <h3 class="value-group__title">社会・業界に向けて</h3>
-              <ul class="value-list">
-                <li>AIエンタメ倫理ガイドラインの策定・普及</li>
-                <li>地域エンタメの経済的・文化的価値の可視化</li>
-                <li>演者と企業・行政・メディアをつなぐ連携基盤</li>
-                <li>エンタメ×地域活性化の成功モデル構築</li>
-                <li>次世代クリエイターが参入しやすい業界環境の整備</li>
-              </ul>
-            </div>
+            <p class="value-col__title" style="color:var(--light-blue);">社会・業界に向けて</p>
+            <ul class="value-ul">
+              <li style="color:rgba(255,255,255,0.78);">AIエンタメ倫理ガイドラインの策定・普及</li>
+              <li style="color:rgba(255,255,255,0.78);">地域エンタメの経済的・文化的価値の可視化</li>
+              <li style="color:rgba(255,255,255,0.78);">演者と企業・行政・メディアをつなぐ連携基盤</li>
+              <li style="color:rgba(255,255,255,0.78);">エンタメ×地域活性化の成功モデル構築</li>
+              <li style="color:rgba(255,255,255,0.78);">次世代クリエイターが参入しやすい業界環境の整備</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -142,16 +125,16 @@
     <!-- GOALS -->
     <section class="section section--gray" aria-labelledby="goals-heading">
       <div class="container">
-        <div class="section-header fade-in">
-          <p class="section-header__en">Goals</p>
+        <div class="section-head reveal">
+          <span class="section-head__kicker">Goals</span>
           <h2 id="goals-heading">数値目標と未来像</h2>
-          <div class="section-header__line"></div>
+          <div class="section-head__line"></div>
         </div>
-        <div class="goals-grid fade-in">
-          <div class="goals-card">
+        <div class="goals-grid stagger">
+          <div class="goals-card reveal tilt">
             <p class="goals-card__yr">3 Years</p>
             <p class="goals-card__sub">2028年 目標</p>
-            <ul class="goals-list">
+            <ul class="goals-ul">
               <li>育成プログラム参加者 累計300名</li>
               <li>AIエンタメ倫理ガイドライン 業界採択5社以上</li>
               <li>地域連携パートナー自治体 10団体以上</li>
@@ -159,15 +142,15 @@
               <li>もりゆか自身の出演・MC件数 年間30件超</li>
             </ul>
           </div>
-          <div class="goals-card">
+          <div class="goals-card reveal tilt">
             <p class="goals-card__yr">5–10 Years</p>
             <p class="goals-card__sub">2030〜2032年 ビジョン</p>
-            <ul class="goals-list">
+            <ul class="goals-ul">
               <li>地域発エンタメ演者の全国ネットワーク構築</li>
               <li>AIと演者が共存する国際的倫理モデルの確立</li>
               <li>育成プログラム卒業生の主要メディア進出</li>
               <li>地域エンタメ産業のGDP比率向上に貢献</li>
-              <li>OYKOT モデルのアジア圏への展開</li>
+              <li>OYKOTモデルのアジア圏への展開</li>
             </ul>
           </div>
         </div>
@@ -175,17 +158,15 @@
     </section>
 
     <!-- CTA -->
-    <section class="home-cta">
-      <div class="container">
-        <div class="fade-in">
-          <h2>OYKOTと、一緒に動く</h2>
-          <p>
-            演者育成・権利保護・AI倫理、いずれかのテーマに関心をお持ちでしたら、<br>
-            ぜひご連絡ください。企業・行政・個人、どなたでも歓迎します。
-          </p>
-          <div class="home-cta__buttons">
-            <a href="contact.html" class="btn btn--primary">お問い合わせ</a>
-            <a href="message.html" class="btn btn--light">代表メッセージを読む</a>
+    <section class="section section--dark" style="text-align:center;" aria-labelledby="oykot-cta-heading">
+      <div class="container container--sm">
+        <div class="reveal">
+          <span style="font-family:var(--font-en); font-size:0.66rem; letter-spacing:0.35em; text-transform:uppercase; color:var(--blue); display:block; margin-bottom:var(--space-sm);">Join Us</span>
+          <h2 id="oykot-cta-heading" style="font-size:clamp(1.8rem,3.5vw,2.8rem); font-weight:200; color:var(--white); margin-bottom:var(--space-md);">OYKOTと、一緒に動く</h2>
+          <p style="color:rgba(200,221,245,0.65); margin-bottom:var(--space-xl);">演者育成・権利保護・AI倫理、いずれかに関心をお持ちでしたらぜひご連絡ください。</p>
+          <div style="display:flex; gap:var(--space-sm); justify-content:center; flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn--primary btn--magnetic">お問い合わせ</a>
+            <a href="story.html"   class="btn btn--ghost  btn--magnetic">代表メッセージ</a>
           </div>
         </div>
       </div>
@@ -193,36 +174,12 @@
 
   </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
-      <div class="footer__inner">
-        <div class="footer__brand">
-          <p class="footer__logo">もりゆか</p>
-          <p class="footer__tagline">演じることで、生きていく。</p>
-          <a href="mailto:contact@moriyuka.com" class="footer__email">contact@moriyuka.com</a>
-        </div>
-        <div>
-          <p class="footer__col-title">Pages</p>
-          <nav class="footer__nav">
-            <a href="about.html">About</a>
-            <a href="career.html">Career</a>
-            <a href="message.html">Message</a>
-            <a href="oykot.html">OYKOT</a>
-            <a href="media.html">Media</a>
-            <a href="contact.html">Contact</a>
-            <a href="blog.html">Blog</a>
-          </nav>
-        </div>
-        <div>
-          <p class="footer__col-title">Follow</p>
-          <div class="footer__sns">
-            <a href="links.html">Instagram</a>
-            <a href="links.html">X (Twitter)</a>
-            <a href="links.html">YouTube</a>
-            <a href="links.html">note</a>
-          </div>
-        </div>
+      <div class="footer__grid">
+        <div><p class="footer__logo">もりゆか</p><p class="footer__tagline">演じることで、生きていく。</p><a href="mailto:contact@moriyuka.com" class="footer__email">contact@moriyuka.com</a></div>
+        <div><span class="footer__col-label">Pages</span><nav class="footer__nav"><a href="story.html">Story</a><a href="works.html">Works</a><a href="oykot.html">OYKOT</a><a href="contact.html">Contact</a></nav></div>
+        <div><span class="footer__col-label">Follow</span><div class="footer__sns"><a href="contact.html#links">Instagram</a><a href="contact.html#links">X (Twitter)</a><a href="contact.html#links">YouTube</a><a href="contact.html#links">note</a></div></div>
       </div>
       <p class="footer__bottom">© 2026 Moriyuka. All rights reserved.</p>
     </div>
